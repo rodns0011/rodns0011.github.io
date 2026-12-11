@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rodns0011.github.io/ildang-calc/sitemap.xml
+Sitemap: https://rodns0011.github.io/sitemap.xml
