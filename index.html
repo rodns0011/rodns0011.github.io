@@ -37,6 +37,39 @@
   "publisher": { "@type": "Organization", "name": "일당계산소", "url": "https://rodns0011.github.io/" }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "회원가입이나 결제가 필요한가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "아니요. 다섯 계산기 모두 무료이고 로그인이나 회원가입 없이 바로 계산됩니다. 설치할 프로그램도 없습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "입력한 일당·근무일수는 어디에 저장되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "서버로 보내지 않고 방문자의 브라우저 안에서만 계산하며, 저장도 하지 않습니다. 다만 ‘결과 공유’로 만든 링크에는 받은 사람이 같은 값으로 다시 계산할 수 있도록 주소에 입력값이 담깁니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "계산 결과가 실제 급여명세서와 다릅니다.",
+      "acceptedAnswer": { "@type": "Answer", "text": "사업장이 신고한 소득 구분(일용근로소득·사업소득 3.3%), 4대보험 가입 내용, 기준소득월액에 따라 실제 공제액이 달라집니다. 각 계산기 하단의 기준일과 계산식을 먼저 확인하시고, 차이가 크면 문의로 알려주세요. 확인해 반영하겠습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "2026년 기준인가요, 2027년 기준인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "4대보험료율과 퇴직공제 일액은 2026년 기준이고, 주휴수당·실업급여 계산기는 2026·2027년 최저임금과 실업급여 상·하한액을 함께 반영합니다. 요율이 바뀌면 페이지의 기준일과 함께 갱신합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "휴대폰에서도 쓸 수 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "네. 화면 폭이 좁으면 카드와 표가 한 열로 표시되고, 일당별 표는 좌우로 넘겨 볼 수 있습니다. 페이지가 한 번 열리면 계산은 기기 안에서 처리됩니다." }
+    }
+  ]
+}
+</script>
 <style>
 :root{--green:#0f6b5c;--green-dark:#0a4d42;--ink:#16302b;--muted:#5b6f6a;--line:#dbe6e2;--bg:#f6f9f8}
 *{box-sizing:border-box}
@@ -67,6 +100,15 @@ footer.site{border-top:1px solid var(--line);background:#fff;padding:22px 0;font
 footer.site a{color:var(--muted);text-decoration:none;margin-right:14px}
 footer.site a:hover{color:var(--green-dark);text-decoration:underline}
 @media (max-width:520px){h1{font-size:1.45rem}main.wrap{padding:24px 20px 40px}}
+section.info .note-inline{margin:10px 0 0;font-size:.9rem;color:var(--muted)}
+section.info details{border-top:1px solid var(--line);padding:10px 0}
+section.info details:first-of-type{border-top:0;padding-top:0}
+section.info details:last-of-type{padding-bottom:0}
+section.info summary{cursor:pointer;font-size:.95rem;font-weight:700;color:#1b3b34;list-style-position:outside}
+section.info summary:hover{color:var(--green-dark)}
+section.info details p{margin:8px 0 0;font-size:.9rem;color:#334842}
+section.info .example{display:grid;gap:6px;margin:12px 0 0;padding:0;list-style:none;font-size:.92rem}
+section.info .example li{padding:8px 12px;background:var(--bg);border-radius:8px;border-left:3px solid var(--green)}
 </style>
 </head>
 <body>
@@ -115,6 +157,55 @@ footer.site a:hover{color:var(--green-dark);text-decoration:underline}
     </li>
   </ul>
 
+  <section class="info" id="when">
+    <h2>어떤 상황에 어떤 계산기를 쓰나요</h2>
+    <ul>
+      <li><strong>하루 일당을 받고 끝나는 날</strong> — <a href="/ildang-calc/">일용직 실수령액 계산기</a>에 일당과 근무일수를 넣으면 소득세·지방소득세·고용보험을 뺀 금액이 나옵니다. 하루 소득세가 1,000원 미만이면 소액부징수로 0원이 됩니다.</li>
+      <li><strong>이번 달에 8일을 넘게 일했다면</strong> — <a href="/ildang-calc/insurance.html">일용직 4대보험 계산기</a>로 국민연금·건강보험·장기요양·고용보험의 근로자 부담분을 확인합니다. 현장이 여러 곳일 때 근무일수를 합산하는 기준도 함께 정리해 두었습니다.</li>
+      <li><strong>현장을 그만두고 적립 내역을 확인할 때</strong> — <a href="/ildang-calc/toejik.html">퇴직공제금 계산기</a>에 시기별 근무일수를 넣으면 적립일수와 예상 퇴직공제금 원금, 252일 요건 충족 여부가 나옵니다.</li>
+      <li><strong>같은 현장에서 1년 넘게 일했다면</strong> — <a href="/ildang-calc/toejikgeum.html">일용직 퇴직금 계산기</a>로 평균임금과 통상임금 중 큰 금액을 적용한 퇴직금을 계산합니다.</li>
+      <li><strong>알바를 그만두고 정산할 때</strong> — <a href="/juhyu-calc/">주휴수당·실업급여 계산기</a>로 주휴수당 발생 여부와 1일 구직급여·소정급여일수를 확인합니다.</li>
+    </ul>
+    <p class="note-inline">다섯 계산기 모두 회원가입 없이 씁니다. 준비물은 일당(또는 시급)과 근무일수·재직기간뿐이고, 입력에서 결과까지 1분이면 끝납니다.</p>
+  </section>
+
+  <section class="info" id="example">
+    <h2>계산 예시 — 일당 20만원으로 20일 일했다면</h2>
+    <p>일당 200,000원으로 20일을 일하고 한꺼번에 정산하는 경우입니다. 같은 조건을 <a href="/ildang-calc/">일당 실수령액 계산기</a>에 넣으면 아래 숫자가 그대로 나옵니다.</p>
+    <ul class="example">
+      <li>총 지급액 <strong>4,000,000원</strong> (200,000원 × 20일)</li>
+      <li>소득세 <strong>27,000원</strong> — (200,000 − 150,000) × 6% × 45% = 하루 1,350원 × 20일</li>
+      <li>지방소득세 <strong>2,700원</strong> — 소득세의 10%</li>
+      <li>고용보험 <strong>36,000원</strong> — 200,000원 × 0.9% × 20일</li>
+      <li>실수령액 <strong>3,934,300원</strong>, 하루 평균 196,715원</li>
+    </ul>
+    <p class="note-inline">이 예시에는 국민연금·건강보험을 넣지 않았습니다. 일용직도 월 8일 이상 일해 가입 대상이 되면 근로자 부담분이 붙으므로 <a href="/ildang-calc/insurance.html">4대보험 계산기</a>에서 따로 확인해야 합니다. 숫자가 어떻게 나왔는지는 계산기 아래 ‘계산 과정 보기’에서 단계별로 볼 수 있습니다.</p>
+  </section>
+
+  <section class="info" id="faq">
+    <h2>자주 묻는 질문</h2>
+    <details>
+      <summary>회원가입이나 결제가 필요한가요?</summary>
+      <p>아니요. 다섯 계산기 모두 무료이고 로그인이나 회원가입 없이 바로 계산됩니다. 설치할 프로그램도 없습니다.</p>
+    </details>
+    <details>
+      <summary>입력한 일당·근무일수는 어디에 저장되나요?</summary>
+      <p>서버로 보내지 않고 방문자의 브라우저 안에서만 계산하며, 저장도 하지 않습니다. 다만 ‘결과 공유’로 만든 링크에는 받은 사람이 같은 값으로 다시 계산할 수 있도록 주소에 입력값이 담깁니다.</p>
+    </details>
+    <details>
+      <summary>계산 결과가 실제 급여명세서와 다릅니다.</summary>
+      <p>사업장이 신고한 소득 구분(일용근로소득·사업소득 3.3%), 4대보험 가입 내용, 기준소득월액에 따라 실제 공제액이 달라집니다. 각 계산기 하단의 기준일과 계산식을 먼저 확인하시고, 차이가 크면 <a href="/ildang-calc/contact.html">문의</a>로 알려주세요. 확인해 반영하겠습니다.</p>
+    </details>
+    <details>
+      <summary>2026년 기준인가요, 2027년 기준인가요?</summary>
+      <p>4대보험료율과 퇴직공제 일액은 2026년 기준이고, 주휴수당·실업급여 계산기는 2026·2027년 최저임금과 실업급여 상·하한액을 함께 반영합니다. 요율이 바뀌면 페이지의 기준일과 함께 갱신합니다.</p>
+    </details>
+    <details>
+      <summary>휴대폰에서도 쓸 수 있나요?</summary>
+      <p>네. 화면 폭이 좁으면 카드와 표가 한 열로 표시되고, 일당별 표는 좌우로 넘겨 볼 수 있습니다. 페이지가 한 번 열리면 계산은 기기 안에서 처리됩니다.</p>
+    </details>
+  </section>
+
   <section class="info">
     <h2>계산 기준과 원칙</h2>
     <ul>
@@ -122,6 +213,16 @@ footer.site a:hover{color:var(--green-dark);text-decoration:underline}
       <li>법령이 바뀌면 계산기도 함께 고치고, 바뀐 날짜를 남깁니다.</li>
       <li>입력값은 브라우저에서만 계산되며 어디에도 저장·전송되지 않습니다. 자세한 내용은 <a href="/ildang-calc/privacy.html">개인정보처리방침</a>을 봐 주세요.</li>
       <li>계산 결과가 실제 급여명세서와 다르면 <a href="/ildang-calc/contact.html">문의</a>로 알려주시면 확인해 반영하겠습니다.</li>
+    </ul>
+  </section>
+
+  <section class="info" id="limits">
+    <h2>이 사이트가 하지 않는 것</h2>
+    <ul>
+      <li>세무·법률 자문이 아닙니다. 신고·청구 전에는 사업장, 세무서, 건설근로자공제회 같은 공식 창구에서 확인하세요.</li>
+      <li>연말정산·종합소득세 신고 계산은 다루지 않습니다. 일용근로소득 원천징수와 4대보험 근로자 부담분까지 계산합니다.</li>
+      <li>사업주 부담분(산재보험 포함)과 퇴직공제 운용수익·대부금은 넣지 않습니다.</li>
+      <li>식대·차량지원·현물급여처럼 과세와 보험 기준이 달라지는 항목은 사업장마다 달라 반영하지 못합니다.</li>
     </ul>
   </section>
 
@@ -138,6 +239,7 @@ footer.site a:hover{color:var(--green-dark);text-decoration:underline}
     <a href="/ildang-calc/contact.html">문의</a>
     <a href="https://kmong.com/gig/905301" rel="noopener">포장 물량 계산기(유료)</a>
     <a href="https://kmong.com/gig/907014" rel="noopener">시공계획서 검산 대행(유료)</a>
+    <a href="/golmokpage/">골목페이지 — 소상공인 홈페이지 제작 샘플</a>
     <p style="margin:10px 0 0">© 2026 일당계산소 · 건설 일용직을 위한 무료 계산기</p>
   </div>
 </footer>
