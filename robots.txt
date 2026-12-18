@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://rodns0011.github.io/sitemap.xml
+
+# 사이트맵 인덱스(2026-12-18 추가)
+Sitemap: https://rodns0011.github.io/sitemap_index.xml
