@@ -45,27 +45,74 @@
     {
       "@type": "Question",
       "name": "회원가입이나 결제가 필요한가요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "아니요. 다섯 계산기 모두 무료이고 로그인이나 회원가입 없이 바로 계산됩니다. 설치할 프로그램도 없습니다." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 다섯 계산기 모두 무료이고 로그인이나 회원가입 없이 바로 계산됩니다. 설치할 프로그램도 없습니다."
+      }
     },
     {
       "@type": "Question",
       "name": "입력한 일당·근무일수는 어디에 저장되나요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "서버로 보내지 않고 방문자의 브라우저 안에서만 계산하며, 저장도 하지 않습니다. 다만 ‘결과 공유’로 만든 링크에는 받은 사람이 같은 값으로 다시 계산할 수 있도록 주소에 입력값이 담깁니다." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "서버로 보내지 않고 방문자의 브라우저 안에서만 계산하며, 저장도 하지 않습니다. 다만 ‘결과 공유’로 만든 링크에는 받은 사람이 같은 값으로 다시 계산할 수 있도록 주소에 입력값이 담깁니다."
+      }
     },
     {
       "@type": "Question",
       "name": "계산 결과가 실제 급여명세서와 다릅니다.",
-      "acceptedAnswer": { "@type": "Answer", "text": "사업장이 신고한 소득 구분(일용근로소득·사업소득 3.3%), 4대보험 가입 내용, 기준소득월액에 따라 실제 공제액이 달라집니다. 각 계산기 하단의 기준일과 계산식을 먼저 확인하시고, 차이가 크면 문의로 알려주세요. 확인해 반영하겠습니다." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "사업장이 신고한 소득 구분(일용근로소득·사업소득 3.3%), 4대보험 가입 내용, 기준소득월액에 따라 실제 공제액이 달라집니다. 각 계산기 하단의 기준일과 계산식을 먼저 확인하시고, 차이가 크면 문의로 알려주세요. 확인해 반영하겠습니다."
+      }
     },
     {
       "@type": "Question",
       "name": "2026년 기준인가요, 2027년 기준인가요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "4대보험료율과 퇴직공제 일액은 2026년 기준이고, 주휴수당·실업급여 계산기는 2026·2027년 최저임금과 실업급여 상·하한액을 함께 반영합니다. 요율이 바뀌면 페이지의 기준일과 함께 갱신합니다." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "4대보험료율과 퇴직공제 일액은 2026년 기준이고, 주휴수당·실업급여 계산기는 2026·2027년 최저임금과 실업급여 상·하한액을 함께 반영합니다. 요율이 바뀌면 페이지의 기준일과 함께 갱신합니다."
+      }
     },
     {
       "@type": "Question",
       "name": "휴대폰에서도 쓸 수 있나요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "네. 화면 폭이 좁으면 카드와 표가 한 열로 표시되고, 일당별 표는 좌우로 넘겨 볼 수 있습니다. 페이지가 한 번 열리면 계산은 기기 안에서 처리됩니다." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 화면 폭이 좁으면 카드와 표가 한 열로 표시되고, 일당별 표는 좌우로 넘겨 볼 수 있습니다. 페이지가 한 번 열리면 계산은 기기 안에서 처리됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "일당이 18만 원이면 세금은 얼마인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "18만 원에서 15만 원을 빼면 과세 대상 3만 원이고, 여기에 2.7%를 곱한 810원이 하루치 소득세입니다. 1,000원 미만이라 매일 지급하면 소액부징수로 0원이지만, 5일분(4,050원)을 한꺼번에 받으면 합계가 1,000원을 넘어 소득세 4,050원과 지방소득세 400원이 원천징수됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "일용직도 4대보험을 떼나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "고용보험은 하루만 일해도 적용되고 급여에서 0.9%가 빠집니다. 국민연금과 건강보험은 한 사업장에서 1개월 이상 일하면서 월 8일 이상 근무하는 등 가입 요건을 채우면 가입 대상이 됩니다. 2026년 근로자 부담은 국민연금 4.75%, 건강보험 3.595%, 장기요양보험료(건강보험료의 13.14%)입니다. 자세한 기준은 4대보험 계산기에서 확인하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "퇴직공제금과 퇴직금은 같은 돈인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아닙니다. 퇴직공제금은 건설근로자공제회에 적립되는 돈으로 건설현장 일용직이 주 대상이고, 퇴직금은 사업장이 근로자퇴직급여 보장법에 따라 지급하는 돈입니다. 같은 현장에 1년 넘게 계속 일했다면 두 제도의 요건을 각각 확인해야 합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2026년 최저임금은 얼마인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2026년 시간급 10,320원(월 2,156,880원)이고, 2027년에는 시간급 10,700원(월 2,236,300원)으로 오릅니다. 최저임금은 주휴수당을 뺀 시급으로 고시되므로, 시급제라면 기본 시급이 10,320원 이상이어야 하고 주휴수당은 그 위에 따로 더해 받아야 합니다."
+      }
     }
   ]
 }
@@ -109,6 +156,15 @@ section.info summary:hover{color:var(--green-dark)}
 section.info details p{margin:8px 0 0;font-size:.9rem;color:#334842}
 section.info .example{display:grid;gap:6px;margin:12px 0 0;padding:0;list-style:none;font-size:.92rem}
 section.info .example li{padding:8px 12px;background:var(--bg);border-radius:8px;border-left:3px solid var(--green)}
+section.info .table-wrap{overflow-x:auto;margin:10px 0 0}
+section.info table{width:100%;border-collapse:collapse;font-size:.9rem;min-width:560px}
+section.info th,section.info td{border-bottom:1px solid var(--line);padding:8px 8px;text-align:left;vertical-align:top}
+section.info thead th{background:var(--bg);font-weight:700;white-space:nowrap}
+section.info td:first-child{font-weight:700;color:#1b3b34;white-space:nowrap}
+section.info td:nth-child(2){color:#334842}
+section.info td:nth-child(3){color:var(--muted);font-size:.84rem}
+section.info ol.history{margin:0;padding-left:20px;font-size:.94rem;color:#334842}
+section.info ol.history li{margin:8px 0}
 </style>
 </head>
 <body>
@@ -182,6 +238,32 @@ section.info .example li{padding:8px 12px;background:var(--bg);border-radius:8px
     <p class="note-inline">이 예시에는 국민연금·건강보험을 넣지 않았습니다. 일용직도 월 8일 이상 일해 가입 대상이 되면 근로자 부담분이 붙으므로 <a href="/ildang-calc/insurance.html">4대보험 계산기</a>에서 따로 확인해야 합니다. 숫자가 어떻게 나왔는지는 계산기 아래 ‘계산 과정 보기’에서 단계별로 볼 수 있습니다.</p>
   </section>
 
+  <section class="info" id="numbers">
+    <h2>2026년 일용직 핵심 숫자 — 한눈에 보기</h2>
+    <p class="note-inline" style="margin:0 0 4px">아래 값은 각 계산기와 같은 법령·공공기관 자료에서 확인한 숫자입니다. <strong>기준일: 2026년 12월 21일.</strong> 요율과 일액은 바뀔 수 있으니 신고·청구 전에 원문과 공식 창구에서 다시 확인하세요.</p>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>항목</th><th>2026년 기준</th><th>근거</th></tr></thead>
+      <tbody>
+        <tr><td>일용근로소득 공제</td><td>하루 150,000원</td><td>소득세법 제47조 제2항</td></tr>
+        <tr><td>일용근로소득세</td><td>(일당 − 150,000원) × 6% × (1 − 55%) = <strong>2.7%</strong>, 지방소득세는 소득세의 10%</td><td>소득세법 제129조 제1항 제4호·제59조 제2항, 지방세법 제103조의13</td></tr>
+        <tr><td>소액부징수</td><td>지급 건의 소득세 합계가 1,000원 미만이면 0원 — 매일 지급하면 일당 <strong>187,037원</strong>까지 소득세 0원</td><td>소득세법 제86조 제1호, 국세청 법인46013-343(1997. 2. 1.)</td></tr>
+        <tr><td>고용보험 (근로자)</td><td>0.9% — 하루만 일해도 적용</td><td>고용보험법 시행령 제12조, 고용노동부 「2026년 고용보험 안내」</td></tr>
+        <tr><td>국민연금·건강보험 가입 기준</td><td>한 사업장에서 1개월 이상 + 월 8일 이상 (국민연금은 월 60시간 이상 또는 월 소득 220만 원 이상)</td><td>4대사회보험 정보연계센터, 2025. 7. 1. 시행 기준</td></tr>
+        <tr><td>국민연금 (근로자)</td><td>4.75% (총 9.5%), 기준소득월액 41만~659만 원</td><td>국민연금법 부칙(법률 제20903호) 제4조, 국민연금공단</td></tr>
+        <tr><td>건강보험 (근로자)</td><td>3.595% (총 7.19%), 보수월액 280,667~127,725,731원</td><td>국민건강보험법 시행령 제44조, 보건복지부(2025. 8. 28.)</td></tr>
+        <tr><td>장기요양보험 (근로자)</td><td>건강보험료의 13.14% (보험료율 0.9448%, 월급 기준 약 0.4724%)</td><td>노인장기요양보험법 제9조·시행령 제4조</td></tr>
+        <tr><td>퇴직공제부금 일액</td><td><strong>8,700원</strong> = 적립분 8,200원 + 부가금 500원 (2026. 4. 1. 이후 입찰공고 공사)</td><td>고용노동부·국토교통부 보도자료(2026. 3. 30.)</td></tr>
+        <tr><td>특별퇴직공제금</td><td>4년 이상 7년 미만 10만 원 신설(2026. 9. 30.) · 7년 이상 30만 · 10년 이상 50만 · 15년 이상 100만 원</td><td>고용노동부·건설근로자공제회 보도자료(2026. 9. 30.)</td></tr>
+        <tr><td>최저임금</td><td>2026년 10,320원 · 2027년 10,700원 (월 209시간 기준 2,156,880원 · 2,236,300원)</td><td>고용노동부 고시 제2025-47호 · 제2026-60호</td></tr>
+        <tr><td>구직급여 상·하한 (1일·8시간)</td><td>2026년 이직: 하한 66,048원 · 상한 68,100원 / 2027년 이직: 하한 68,480원 (상한은 개편 예정)</td><td>고용보험법 제45조·제46조, 같은 법 시행령 제68조, 고용노동부</td></tr>
+        <tr><td>일용직 퇴직금 요건</td><td>계속근로 1년 이상 + 4주 평균 주 15시간 이상</td><td>근로자퇴직급여 보장법 제4조 제1항 단서</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="note-inline">숫자를 직접 넣어 보려면 위 계산기 카드를 누르세요. 계산식 전체와 반올림 규칙, 출처 목록은 <a href="/ildang-calc/about.html">계산 기준 페이지</a>에 있습니다.</p>
+  </section>
+
   <section class="info" id="faq">
     <h2>자주 묻는 질문</h2>
     <details>
@@ -203,6 +285,22 @@ section.info .example li{padding:8px 12px;background:var(--bg);border-radius:8px
     <details>
       <summary>휴대폰에서도 쓸 수 있나요?</summary>
       <p>네. 화면 폭이 좁으면 카드와 표가 한 열로 표시되고, 일당별 표는 좌우로 넘겨 볼 수 있습니다. 페이지가 한 번 열리면 계산은 기기 안에서 처리됩니다.</p>
+    </details>
+    <details>
+      <summary>일당이 18만 원이면 세금은 얼마인가요?</summary>
+      <p>18만 원에서 15만 원을 빼면 과세 대상 3만 원이고, 여기에 2.7%를 곱한 810원이 하루치 소득세입니다. 1,000원 미만이라 매일 지급하면 소액부징수로 0원이지만, 5일분(4,050원)을 한꺼번에 받으면 합계가 1,000원을 넘어 소득세 4,050원과 지방소득세 400원이 원천징수됩니다.</p>
+    </details>
+    <details>
+      <summary>일용직도 4대보험을 떼나요?</summary>
+      <p>고용보험은 하루만 일해도 적용되고 급여에서 0.9%가 빠집니다. 국민연금과 건강보험은 한 사업장에서 1개월 이상 일하면서 월 8일 이상 근무하는 등 가입 요건을 채우면 가입 대상이 됩니다. 2026년 근로자 부담은 국민연금 4.75%, 건강보험 3.595%, 장기요양보험료(건강보험료의 13.14%)입니다. 자세한 기준은 4대보험 계산기에서 확인하세요.</p>
+    </details>
+    <details>
+      <summary>퇴직공제금과 퇴직금은 같은 돈인가요?</summary>
+      <p>아닙니다. 퇴직공제금은 건설근로자공제회에 적립되는 돈으로 건설현장 일용직이 주 대상이고, 퇴직금은 사업장이 근로자퇴직급여 보장법에 따라 지급하는 돈입니다. 같은 현장에 1년 넘게 계속 일했다면 두 제도의 요건을 각각 확인해야 합니다.</p>
+    </details>
+    <details>
+      <summary>2026년 최저임금은 얼마인가요?</summary>
+      <p>2026년 시간급 10,320원(월 2,156,880원)이고, 2027년에는 시간급 10,700원(월 2,236,300원)으로 오릅니다. 최저임금은 주휴수당을 뺀 시급으로 고시되므로, 시급제라면 기본 시급이 10,320원 이상이어야 하고 주휴수당은 그 위에 따로 더해 받아야 합니다.</p>
     </details>
   </section>
 
@@ -226,9 +324,28 @@ section.info .example li{padding:8px 12px;background:var(--bg);border-radius:8px
     </ul>
   </section>
 
-  <section class="info">
-    <h2>이 사이트를 운영하는 방법</h2>
-    <p style="margin:0;font-size:.94rem;color:#334842">계산기는 모두 무료이고 로그인도 필요 없습니다. 운영 비용은 페이지에 표시되는 광고로 충당합니다. 광고는 Google AdSense를 통해 게재되며, 광고로 인해 계산 결과나 입력값이 달라지지는 않습니다.</p>
+  <section class="info" id="how">
+    <h2>콘텐츠는 이렇게 만들고 관리합니다</h2>
+    <ul>
+      <li><strong>근거가 있는 숫자만</strong> — 법령 조문과 국세청·고용노동부·국민연금공단·국민건강보험공단·건설근로자공제회 등 공공기관 공개 자료에서 직접 확인한 값만 계산식에 넣습니다. 확인되지 않은 값은 계산기에 넣지 않습니다.</li>
+      <li><strong>기준일을 밝힙니다</strong> — 각 계산기 아래에 기준일과 출처를 적고, 요율·일액이 바뀌면 계산식과 안내 문구를 함께 고칩니다.</li>
+      <li><strong>오류 제보를 받아 고칩니다</strong> — <a href="/ildang-calc/contact.html">문의</a>로 알려주신 내용은 근거 자료를 확인한 뒤 수정하고, 수정 날짜와 내용을 <a href="/ildang-calc/about.html#updates">업데이트 이력</a>에 남깁니다.</li>
+      <li><strong>광고와 계산 결과를 분리합니다</strong> — 계산기는 모두 무료이고 로그인도 필요 없습니다. 운영 비용은 페이지에 표시되는 Google AdSense 광고로 충당하며, 광고로 인해 계산 결과나 안내 문구가 달라지지는 않습니다.</li>
+      <li><strong>개인정보를 모으지 않습니다</strong> — 입력값은 브라우저 안에서만 계산하고 서버로 보내지 않습니다. 자세한 내용은 <a href="/ildang-calc/privacy.html">개인정보처리방침</a>에 있습니다.</li>
+    </ul>
+  </section>
+
+  <section class="info" id="updates">
+    <h2>업데이트 이력</h2>
+    <ol class="history">
+      <li><strong>2026년 12월 21일</strong> — 허브에 「2026년 일용직 핵심 숫자」 표와 콘텐츠 운영 원칙을 추가했습니다. 홍보용 샘플 페이지(골목페이지)는 검색 색인에서 제외했습니다. 계산기들의 화면 자주 묻는 질문과 FAQ 구조화 데이터 문장을 같게 맞췄습니다.</li>
+      <li><strong>2026년 12월 20일</strong> — 일용직 퇴직금 계산기에 평균임금을 바꾸는 네 가지(상여금·연차수당 3/12, 제외기간, 중간정산)와 계속근로 공백 판단 기준을 추가했습니다.</li>
+      <li><strong>2026년 12월 19일</strong> — 퇴직공제금 계산기에 특별퇴직공제금 4년 구간(2026. 9. 30. 신설)을 반영했습니다.</li>
+      <li><strong>2026년 12월 11일</strong> — 일용직 퇴직금 계산기를 추가했습니다.</li>
+      <li><strong>2026년 12월 8일</strong> — 일용직 4대보험 계산기를 추가했습니다.</li>
+      <li><strong>2026년 12월 5일</strong> — 사이트를 공개했습니다.</li>
+    </ol>
+    <p class="note-inline">계산식·출처와 전체 이력은 <a href="/ildang-calc/about.html">계산 기준과 사이트 소개</a>에서 볼 수 있습니다.</p>
   </section>
 </main>
 
@@ -241,7 +358,7 @@ section.info .example li{padding:8px 12px;background:var(--bg);border-radius:8px
     <a href="https://kmong.com/gig/907014" rel="noopener">시공계획서 검산 대행(유료)</a>
     <a href="https://kmong.com/gig/908136" rel="noopener">현장 사진대지 자동 생성기(유료)</a>
     <a href="/golmokpage/">골목페이지 — 소상공인 홈페이지 제작 샘플</a>
-    <p style="margin:10px 0 0">© 2026 일당계산소 · 건설 일용직을 위한 무료 계산기</p>
+    <p style="margin:10px 0 0">© 2026 일당계산소 · 건설 일용직을 위한 무료 계산기 · 사이트 갱신 2026년 12월 21일</p>
   </div>
 </footer>
 </body>
